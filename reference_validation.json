@@ -1,0 +1,13 @@
+{
+  "implementation": "pandas independent full-table check",
+  "pandas_version": "3.0.1",
+  "rows": 2075259,
+  "valid": 2049280,
+  "max_correlation_abs_error": 1.540800820265531e-11,
+  "max_mean_abs_error": 9.379164112033322e-13,
+  "max_hour_mean_abs_error": 3.1086244689504383e-15,
+  "unique_timestamps": true,
+  "constant_one_minute_step": true,
+  "first": "2006-12-16 17:24:00",
+  "last": "2010-11-26 21:02:00"
+}
